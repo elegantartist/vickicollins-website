@@ -160,5 +160,7 @@
   <div class="footer-copyright">© 2026 Vicki Collins. All rights reserved | <a href="/privacy-policy/">Privacy Policy</a></div>
 </footer>
 <script src="/assets/js/site.js" defer></script>
+<!-- visit counter (counts only: no cookies, nothing about who you are) -->
+<script>(function(){try{var b="https://studio.vickicollins.com.au/v",u=new URL(location.href),q=u.searchParams,r="",ss=window.sessionStorage,K="vc_arrival",a=null;try{r=document.referrer?new URL(document.referrer).hostname:""}catch(e){}var own=/(^|\.)vickicollins\.com\.au$/.test(r);try{a=JSON.parse(ss.getItem(K)||"null")}catch(e){}var arrived=!a||(!own&&(r||q.get("utm_source"))&&!(a.r===r&&a.s===(q.get("utm_source")||"")&&a.c===(q.get("utm_campaign")||"")));if(arrived){a={r:r,s:q.get("utm_source")||"",c:q.get("utm_campaign")||""};try{ss.setItem(K,JSON.stringify(a))}catch(e){}}function send(k){if(!navigator.sendBeacon)return;navigator.sendBeacon(b,JSON.stringify({k:k,p:u.pathname,r:a.r,s:a.s,c:a.c}))}if(arrived)send("visit");send("view");document.addEventListener("click",function(e){var t=e.target.closest&&e.target.closest('a[href^="tel:"]');if(t)send("call")},true);document.addEventListener("submit",function(e){if(e.target.closest&&e.target.closest("form.mk-contact-form"))send("enquiry")},true)}catch(e){}})();</script>
 </body>
 </html>
